@@ -1,0 +1,6 @@
+{
+  "name": "Bahrain Direct Order",
+  "description": "Mobile-first commission-free WhatsApp food ordering platform for restaurants across Bahrain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
