@@ -3724,5 +3724,3191 @@
     "reviewCount": "130+",
     "prepTime": "20–30 mins",
     "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg"
+  },
+  "diyar-al-hidd-grills-arad": {
+    "name": "Diyar Al Hidd Grills Arad",
+    "logo": "/logos/diyar-al-hidd-grills-arad.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Arad",
+    "cuisine": "Shawarma",
+    "rating": 4.8,
+    "reviewCount": "120+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97333228438",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "diyar-al-hidd-grills-arad-1",
+        "name": "Beef Farah Burger",
+        "category": "Shawarma & Wraps",
+        "price": 1.7,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "diyar-al-hidd-grills-arad-2",
+        "name": "Arayes Sandwich",
+        "category": "Shawarma & Wraps",
+        "price": 2.5,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg",
+        "popular": true
+      },
+      {
+        "id": "diyar-al-hidd-grills-arad-3",
+        "name": "2 Tikka Shawarma Meal Combo",
+        "category": "Meals & Combos",
+        "price": 3.1,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      }
+    ]
+  },
+  "lahab-restaurant": {
+    "name": "Lahab Restaurant",
+    "logo": "/logos/lahab-restaurant.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "A'ali",
+    "cuisine": "Shawarma",
+    "rating": 4.9,
+    "reviewCount": "140+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97333447433",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "lahab-restaurant-1",
+        "name": "Mexican Chicken Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 2.3,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "lahab-restaurant-2",
+        "name": "Smoky Chicken Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 2.3,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "lahab-restaurant-3",
+        "name": "Parmesan Chicken Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 2.3,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "lahab-restaurant-4",
+        "name": "Signature Chicken Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 2.3,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "lahab-restaurant-5",
+        "name": "Granata Chicken Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 2.3,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "shawarma-sauce": {
+    "name": "Shawarma & Sauce",
+    "logo": "/logos/shawarma-sauce.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Malkiyah",
+    "cuisine": "Shawarma",
+    "rating": 4.5,
+    "reviewCount": "160+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97338360888",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "instagramUrl": "https://www.instagram.com/shawarma.sauce/",
+    "menu": [
+      {
+        "id": "shawarma-sauce-1",
+        "name": "Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "shawarma-sauce-2",
+        "name": "Smash Burger",
+        "category": "Shawarma & Wraps",
+        "price": 1.55,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "shawarma-sauce-3",
+        "name": "Pizza",
+        "category": "Shawarma & Wraps",
+        "price": 2,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      }
+    ]
+  },
+  "shawarma-bosaud": {
+    "name": "Shawarma bosaud شوارما بوسعود",
+    "logo": "/logos/shawarma-bosaud.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Arad",
+    "cuisine": "Shawarma",
+    "rating": 4.6,
+    "reviewCount": "180+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97339060300",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "shawarma-bosaud-1",
+        "name": "Chicken Shawarma Saj",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "shawarma-bosaud-2",
+        "name": "Chicken Malghoom",
+        "category": "Shawarma & Wraps",
+        "price": 1.2,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "shawarma-bosaud-3",
+        "name": "Pomegranate Chicken Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 1.3,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "shawarma-bosaud-4",
+        "name": "Pomegranate Beef Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 1.4,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      },
+      {
+        "id": "shawarma-bosaud-5",
+        "name": "Family Box",
+        "category": "Meals & Combos",
+        "price": 7.2,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      }
+    ]
+  },
+  "zaweyat-qaws-al-matar-shawarma-arad": {
+    "name": "ZAWEYAT QAWS AL MATAR SHAWARMA (Arad)",
+    "logo": "/logos/zaweyat-qaws-al-matar-shawarma-arad.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Arad",
+    "cuisine": "Shawarma",
+    "rating": 4.7,
+    "reviewCount": "200+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97335385757",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "zaweyat-qaws-al-matar-shawarma-arad-1",
+        "name": "Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "zaweyat-qaws-al-matar-shawarma-arad-2",
+        "name": "Malghoom",
+        "category": "Shawarma & Wraps",
+        "price": 1.55,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "popular": true
+      }
+    ]
+  },
+  "ustadh-al-shawarma": {
+    "name": "أستاذ الشاورما",
+    "logo": "/logos/ustadh-al-shawarma.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Tubli",
+    "cuisine": "Shawarma",
+    "rating": 4.8,
+    "reviewCount": "220+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97333533305",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "ustadh-al-shawarma-1",
+        "name": "Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "ustadh-al-shawarma-2",
+        "name": "Shawarma Crepe",
+        "category": "Shawarma & Wraps",
+        "price": 1.55,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "ustadh-al-shawarma-3",
+        "name": "Tortilla Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 2,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      }
+    ]
+  },
+  "karak-al-bustan": {
+    "name": "KARAK AL BUSTAN",
+    "logo": "/logos/karak-al-bustan.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Karak Cafe",
+    "rating": 4.5,
+    "reviewCount": "100+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97333454123",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "karak-al-bustan-1",
+        "name": "Karak",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "karak-al-bustan-2",
+        "name": "Chicken Kufta",
+        "category": "Sandwiches & Chapati",
+        "price": 0.9,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "karak-al-bustan-3",
+        "name": "Liver Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 1.3,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      },
+      {
+        "id": "karak-al-bustan-4",
+        "name": "Karkadi",
+        "category": "Drinks & Tea",
+        "price": 0.5,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true
+      }
+    ]
+  },
+  "karak-stop": {
+    "name": "KARAK STOP",
+    "logo": "/logos/karak-stop.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "A'ali",
+    "cuisine": "Karak Cafe",
+    "rating": 4.6,
+    "reviewCount": "120+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97333454838",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "karak-stop-1",
+        "name": "Karak Tea",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "karak-stop-2",
+        "name": "Arabic Coffee",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "popular": true
+      },
+      {
+        "id": "karak-stop-3",
+        "name": "Chapati",
+        "category": "Sandwiches & Chapati",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      }
+    ]
+  },
+  "karak-barzan": {
+    "name": "Karak Barzan",
+    "logo": "/logos/karak-barzan.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Karak Cafe",
+    "rating": 4.7,
+    "reviewCount": "140+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97333682221",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "karak-barzan-1",
+        "name": "Karak Tea",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "karak-barzan-2",
+        "name": "Barzan Mix Club",
+        "category": "Sandwiches & Chapati",
+        "price": 0.9,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "karak-barzan-3",
+        "name": "Chicken Kufta",
+        "category": "Sandwiches & Chapati",
+        "price": 1.3,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "karak-barzan-4",
+        "name": "Beef Kufta",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      }
+    ]
+  },
+  "karak-palace-budaiya": {
+    "name": "Karak Palace - Budaiya",
+    "logo": "/logos/karak-palace-budaiya.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Budaiya",
+    "cuisine": "Karak Cafe",
+    "rating": 4.8,
+    "reviewCount": "160+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97335344586",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "karak-palace-budaiya-1",
+        "name": "Alu Kufta",
+        "category": "Sandwiches & Chapati",
+        "price": 0.25,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "karak-palace-budaiya-2",
+        "name": "Samosa Achar Cheese",
+        "category": "Sandwiches & Chapati",
+        "price": 0.35,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "karak-palace-budaiya-3",
+        "name": "Corn Cheese",
+        "category": "Sandwiches & Chapati",
+        "price": 0.35,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      },
+      {
+        "id": "karak-palace-budaiya-4",
+        "name": "Chips Oman + Karak Liter + Nutella",
+        "category": "Meals & Combos",
+        "price": 2.3,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg"
+      }
+    ]
+  },
+  "karak-tea-cafeteria": {
+    "name": "Karak Tea Cafeteria",
+    "logo": "/logos/karak-tea-cafeteria.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Sitra",
+    "cuisine": "Karak Cafe",
+    "rating": 4.9,
+    "reviewCount": "180+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97334373797",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "karak-tea-cafeteria-1",
+        "name": "Karak",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "karak-tea-cafeteria-2",
+        "name": "Coffee",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "popular": true
+      },
+      {
+        "id": "karak-tea-cafeteria-3",
+        "name": "Latte",
+        "category": "Drinks & Tea",
+        "price": 1.3,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg"
+      },
+      {
+        "id": "karak-tea-cafeteria-4",
+        "name": "Hot Chocolate",
+        "category": "Drinks & Tea",
+        "price": 0.8,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true
+      }
+    ]
+  },
+  "karak-high-way-city": {
+    "name": "Karak high Way city",
+    "logo": "/logos/karak-high-way-city.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Tubli",
+    "cuisine": "Karak Cafe",
+    "rating": 4.5,
+    "reviewCount": "200+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97333237078",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "karak-high-way-city-1",
+        "name": "Karak Tea",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "karak-high-way-city-2",
+        "name": "Sandwiches",
+        "category": "Sandwiches & Chapati",
+        "price": 0.9,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      }
+    ]
+  },
+  "king-karak-tubli": {
+    "name": "King Karak (Tubli)",
+    "logo": "/logos/king-karak-tubli.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Tubli",
+    "cuisine": "Karak Cafe",
+    "rating": 4.6,
+    "reviewCount": "220+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97333312563",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "king-karak-tubli-1",
+        "name": "Samboosa Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "king-karak-tubli-2",
+        "name": "Sausage Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "king-karak-tubli-3",
+        "name": "Oman Chips Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      },
+      {
+        "id": "king-karak-tubli-4",
+        "name": "Shakshouka Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      },
+      {
+        "id": "king-karak-tubli-5",
+        "name": "Broasted Chicken",
+        "category": "Sandwiches & Chapati",
+        "price": 0.9,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "king-karak-budaiya": {
+    "name": "King Karak budaiya ملك الكرك",
+    "logo": "/logos/king-karak-budaiya.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Budaiya",
+    "cuisine": "Karak Cafe",
+    "rating": 4.7,
+    "reviewCount": "60+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97335448785",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "king-karak-budaiya-1",
+        "name": "Cheese Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.4,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "king-karak-budaiya-2",
+        "name": "Samboosa Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "king-karak-budaiya-3",
+        "name": "Oman Chips Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      },
+      {
+        "id": "king-karak-budaiya-4",
+        "name": "Nutella Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      },
+      {
+        "id": "king-karak-budaiya-5",
+        "name": "Cheese Honey Sandwich",
+        "category": "Sandwiches & Chapati",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      }
+    ]
+  },
+  "mr-karak": {
+    "name": "MR.KARAK | كَــــــرَكْ",
+    "logo": "/logos/mr-karak.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Al Lawzi",
+    "cuisine": "Karak Cafe",
+    "rating": 4.8,
+    "reviewCount": "80+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97336588156",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "instagramUrl": "https://instagram.com/mrkarak.bh",
+    "menu": [
+      {
+        "id": "mr-karak-1",
+        "name": "Karak Tea",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "mr-karak-2",
+        "name": "Chapati",
+        "category": "Sandwiches & Chapati",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "mr-karak-3",
+        "name": "Sandwiches",
+        "category": "Sandwiches & Chapati",
+        "price": 1.3,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      }
+    ]
+  },
+  "seventies-karak-1977-busaiteen": {
+    "name": "Seventies Karak 1977 - Busaiteen",
+    "logo": "/logos/seventies-karak-1977-busaiteen.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Karak Cafe",
+    "rating": 4.9,
+    "reviewCount": "100+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97333421431",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "seventies-karak-1977-busaiteen-1",
+        "name": "Karak Tea",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "seventies-karak-1977-busaiteen-2",
+        "name": "Oman Chips Chapati",
+        "category": "Sandwiches & Chapati",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "seventies-karak-1977-busaiteen-3",
+        "name": "Egg Toast",
+        "category": "Sandwiches & Chapati",
+        "price": 1.3,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      }
+    ]
+  },
+  "um-abdulrahman-karak-tea": {
+    "name": "um abdulrahman Karak Tea",
+    "logo": "/logos/um-abdulrahman-karak-tea.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Al Hidd",
+    "cuisine": "Karak Cafe",
+    "rating": 4.5,
+    "reviewCount": "120+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97334049161",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "um-abdulrahman-karak-tea-1",
+        "name": "Karak Tea",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "um-abdulrahman-karak-tea-2",
+        "name": "Milk Tea",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "popular": true
+      },
+      {
+        "id": "um-abdulrahman-karak-tea-3",
+        "name": "Sandwiches",
+        "category": "Sandwiches & Chapati",
+        "price": 1.3,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      }
+    ]
+  },
+  "al-kaser-biryani-grill": {
+    "name": "Al Kaser Biryani & Grill",
+    "logo": "/logos/al-kaser-biryani-grill.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Jid Ali, Isa Town",
+    "cuisine": "Biryani",
+    "rating": 4.5,
+    "reviewCount": "140+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97334209966",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "al-kaser-biryani-grill-1",
+        "name": "Chicken Biryani",
+        "category": "Biryani & Grills",
+        "price": 2.2,
+        "description": "House favorite from our biryani kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "al-kaser-biryani-grill-2",
+        "name": "Beef Biryani",
+        "category": "Biryani & Grills",
+        "price": 2.8,
+        "description": "House favorite from our biryani kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "popular": true
+      },
+      {
+        "id": "al-kaser-biryani-grill-3",
+        "name": "Mandi",
+        "category": "Biryani & Grills",
+        "price": 3.4,
+        "description": "House favorite from our biryani kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      },
+      {
+        "id": "al-kaser-biryani-grill-4",
+        "name": "Grills",
+        "category": "Biryani & Grills",
+        "price": 2.2,
+        "description": "House favorite from our biryani kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      }
+    ]
+  },
+  "bait-alsultan-restaurant": {
+    "name": "Bait AlSultan Restaurant",
+    "logo": "/logos/bait-alsultan-restaurant.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Isa Town",
+    "cuisine": "Biryani",
+    "rating": 4.6,
+    "reviewCount": "160+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97334442009",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "instagramUrl": "https://instagram.com/baitalsultanbh",
+    "menu": [
+      {
+        "id": "bait-alsultan-restaurant-1",
+        "name": "Butter Chicken Curry",
+        "category": "Biryani & Grills",
+        "price": 3.5,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "bait-alsultan-restaurant-2",
+        "name": "Krahi Curry",
+        "category": "Biryani & Grills",
+        "price": 3.5,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "popular": true
+      },
+      {
+        "id": "bait-alsultan-restaurant-3",
+        "name": "Biryani",
+        "category": "Biryani & Grills",
+        "price": 3.4,
+        "description": "House favorite from our biryani kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      },
+      {
+        "id": "bait-alsultan-restaurant-4",
+        "name": "Mandi",
+        "category": "Biryani & Grills",
+        "price": 2.2,
+        "description": "House favorite from our biryani kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      },
+      {
+        "id": "bait-alsultan-restaurant-5",
+        "name": "Baby Chicken",
+        "category": "Biryani & Grills",
+        "price": 5,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "desi-farmaish-kitchen-w-l-l": {
+    "name": "Desi Farmaish Kitchen W.L.L",
+    "logo": "/logos/desi-farmaish-kitchen-w-l-l.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Budaiya",
+    "cuisine": "Biryani",
+    "rating": 4.7,
+    "reviewCount": "180+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97338444381",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "desi-farmaish-kitchen-w-l-l-1",
+        "name": "Mughlai Biryani",
+        "category": "Biryani & Grills",
+        "price": 3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "desi-farmaish-kitchen-w-l-l-2",
+        "name": "Kaju Biryani",
+        "category": "Biryani & Grills",
+        "price": 3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "popular": true
+      },
+      {
+        "id": "desi-farmaish-kitchen-w-l-l-3",
+        "name": "Tikka Biryani",
+        "category": "Biryani & Grills",
+        "price": 3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      },
+      {
+        "id": "desi-farmaish-kitchen-w-l-l-4",
+        "name": "Chicken 65 Biryani",
+        "category": "Biryani & Grills",
+        "price": 3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "desi-farmaish-kitchen-w-l-l-5",
+        "name": "Farmaish Special Biryani",
+        "category": "Biryani & Grills",
+        "price": 3.2,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      }
+    ]
+  },
+  "mandi-palace-restaurant": {
+    "name": "MANDI PALACE RESTAURANT",
+    "logo": "/logos/mandi-palace-restaurant.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Budaiya",
+    "cuisine": "Biryani",
+    "rating": 4.8,
+    "reviewCount": "200+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97335341200",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "mandi-palace-restaurant-1",
+        "name": "Single Borma Sudani Meat",
+        "category": "Biryani & Grills",
+        "price": 3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "mandi-palace-restaurant-2",
+        "name": "Single Arabic Meat With Rice",
+        "category": "Sides & Extras",
+        "price": 7.5,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "popular": true
+      },
+      {
+        "id": "mandi-palace-restaurant-3",
+        "name": "Mandi Meat",
+        "category": "Biryani & Grills",
+        "price": 8.5,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      }
+    ]
+  },
+  "miral-restaurant": {
+    "name": "MIRAL RESTAURANT",
+    "logo": "/logos/miral-restaurant.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Souq Waqef, Hamad Town",
+    "cuisine": "Biryani",
+    "rating": 4.9,
+    "reviewCount": "220+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97366612145",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "instagramUrl": "https://www.instagram.com/miral_queen_restaurant",
+    "menu": [
+      {
+        "id": "miral-restaurant-1",
+        "name": "Chicken Shawarma",
+        "category": "Biryani & Grills",
+        "price": 0.3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "miral-restaurant-2",
+        "name": "Biryani",
+        "category": "Biryani & Grills",
+        "price": 2.8,
+        "description": "House favorite from our biryani kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "popular": true
+      },
+      {
+        "id": "miral-restaurant-3",
+        "name": "Chicken Handi",
+        "category": "Biryani & Grills",
+        "price": 3.4,
+        "description": "House favorite from our biryani kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "mohammed-noor-bukhari-restaurant-isa-town": {
+    "name": "Mohammed Noor Bukhari Restaurant - Isa Town",
+    "logo": "/logos/mohammed-noor-bukhari-restaurant-isa-town.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Jid Ali, Isa Town",
+    "cuisine": "Biryani",
+    "rating": 4.5,
+    "reviewCount": "60+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97366665377",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "mohammed-noor-bukhari-restaurant-isa-town-1",
+        "name": "Biryani Rice",
+        "category": "Sides & Extras",
+        "price": 0.9,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "mohammed-noor-bukhari-restaurant-isa-town-2",
+        "name": "Bukhari Rice",
+        "category": "Sides & Extras",
+        "price": 0.9,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "popular": true
+      },
+      {
+        "id": "mohammed-noor-bukhari-restaurant-isa-town-3",
+        "name": "Bishawer Rice",
+        "category": "Sides & Extras",
+        "price": 0.9,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      },
+      {
+        "id": "mohammed-noor-bukhari-restaurant-isa-town-4",
+        "name": "Small Mix Grills",
+        "category": "Biryani & Grills",
+        "price": 2.85,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      },
+      {
+        "id": "mohammed-noor-bukhari-restaurant-isa-town-5",
+        "name": "Full Chicken + Rice",
+        "category": "Meals & Combos",
+        "price": 5,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "burger-o-burger": {
+    "name": "Burger 'O' Burger",
+    "logo": "/logos/burger-o-burger.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Saar",
+    "cuisine": "Burger",
+    "rating": 4.5,
+    "reviewCount": "160+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97334337786",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "instagramUrl": "http://instagram.com/burger0burger",
+    "menu": [
+      {
+        "id": "burger-o-burger-1",
+        "name": "Classic Beef Paratha",
+        "category": "Drinks & Tea",
+        "price": 1.8,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "burger-o-burger-2",
+        "name": "Ruman Burger",
+        "category": "Burgers",
+        "price": 2.6,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "burger-o-burger-3",
+        "name": "Original Double Smash",
+        "category": "Burgers",
+        "price": 3,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      },
+      {
+        "id": "burger-o-burger-4",
+        "name": "Dynamite Beef",
+        "category": "Burgers",
+        "price": 3.3,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "burger-zone": {
+    "name": "Burger Zone",
+    "logo": "/logos/burger-zone.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Janabiyah",
+    "cuisine": "Burger",
+    "rating": 4.6,
+    "reviewCount": "180+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97338084084",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "burger-zone-1",
+        "name": "Mushroom Zone",
+        "category": "Burgers",
+        "price": 3.08,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "burger-zone-2",
+        "name": "Big Boss",
+        "category": "Burgers",
+        "price": 3.88,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "burger-zone-3",
+        "name": "Carnival",
+        "category": "Burgers",
+        "price": 3.9,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      },
+      {
+        "id": "burger-zone-4",
+        "name": "The Beast",
+        "category": "Burgers",
+        "price": 4.38,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "chubby-s-burger": {
+    "name": "Chubby’s Burger",
+    "logo": "/logos/chubby-s-burger.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Burger",
+    "rating": 4.7,
+    "reviewCount": "200+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97336123040",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "chubby-s-burger-1",
+        "name": "90s Burger",
+        "category": "Burgers",
+        "price": 2.5,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "chubby-s-burger-2",
+        "name": "Signature Burger",
+        "category": "Burgers",
+        "price": 3.15,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "chubby-s-burger-3",
+        "name": "London Fries",
+        "category": "Sides & Extras",
+        "price": 0.8,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "local-home-burger": {
+    "name": "Local Home Burger",
+    "logo": "/logos/local-home-burger.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Al Hidd",
+    "cuisine": "Burger",
+    "rating": 4.8,
+    "reviewCount": "220+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97338450985",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "local-home-burger-1",
+        "name": "Mushroom Double Grilled Burger Meal",
+        "category": "Meals & Combos",
+        "price": 2.9,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "local-home-burger-2",
+        "name": "Mix Burger",
+        "category": "Burgers",
+        "price": 3.15,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "local-home-burger-3",
+        "name": "Club",
+        "category": "Burgers",
+        "price": 3.8,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "sliders-saar": {
+    "name": "Sliders (Saar)",
+    "logo": "/logos/sliders-saar.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Saar",
+    "cuisine": "Burger",
+    "rating": 4.9,
+    "reviewCount": "60+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97366767001",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "sliders-saar-1",
+        "name": "Double Stack Meat Sliders",
+        "category": "Burgers",
+        "price": 2.05,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "sliders-saar-2",
+        "name": "Meal",
+        "category": "Meals & Combos",
+        "price": 3.3,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "sliders-saar-3",
+        "name": "Triple Stack Meal",
+        "category": "Meals & Combos",
+        "price": 4.1,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "sliders-zayed-town": {
+    "name": "Sliders (Zayed Town)",
+    "logo": "/logos/sliders-zayed-town.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Zayed Town",
+    "cuisine": "Burger",
+    "rating": 4.5,
+    "reviewCount": "80+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97366767005",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "sliders-zayed-town-1",
+        "name": "Double Jack Slider",
+        "category": "Burgers",
+        "price": 2.5,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "sliders-zayed-town-2",
+        "name": "Monterey Chicken Slider",
+        "category": "Burgers",
+        "price": 3.15,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "sliders-zayed-town-3",
+        "name": "Chili Cheese Fries",
+        "category": "Sides & Extras",
+        "price": 0.8,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "fm-location": {
+    "name": "FM LOCATION",
+    "logo": "/logos/fm-location.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Barbar",
+    "cuisine": "Fast Food",
+    "rating": 4.9,
+    "reviewCount": "160+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97333550606",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "fm-location-1",
+        "name": "Burgers",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "fm-location-2",
+        "name": "Chicken Sandwich",
+        "category": "Signature Items",
+        "price": 2.35,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "fm-location-3",
+        "name": "Roast Beef",
+        "category": "Signature Items",
+        "price": 2.9,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "fm-location-4",
+        "name": "Pizza",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "flavor-frame-restaurant": {
+    "name": "Flavor Frame Restaurant",
+    "logo": "/logos/flavor-frame-restaurant.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Tubli",
+    "cuisine": "Fast Food",
+    "rating": 4.5,
+    "reviewCount": "180+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97334481288",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "flavor-frame-restaurant-1",
+        "name": "Shami Kabab Burger",
+        "category": "Signature Items",
+        "price": 0.9,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "flavor-frame-restaurant-2",
+        "name": "Chicken Shawarma Meal",
+        "category": "Meals & Combos",
+        "price": 2.4,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "flavor-frame-restaurant-3",
+        "name": "FFR Briochat",
+        "category": "Signature Items",
+        "price": 2.4,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "jabdati-cafeteria": {
+    "name": "Jabdati Cafeteria كفتيريا جبدتي",
+    "logo": "/logos/jabdati-cafeteria.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Jeblat Hebshi",
+    "cuisine": "Fast Food",
+    "rating": 4.6,
+    "reviewCount": "200+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97338382227",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "jabdati-cafeteria-1",
+        "name": "Kufta",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "jabdati-cafeteria-2",
+        "name": "Keema",
+        "category": "Signature Items",
+        "price": 2.35,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "jabdati-cafeteria-3",
+        "name": "Nuggets",
+        "category": "Sides & Extras",
+        "price": 2.9,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "jabdati-cafeteria-4",
+        "name": "Chicken Tandoori",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "king-karak-salmabad-tea-tazz": {
+    "name": "King Karak (Salmabad / Tea Tazz)",
+    "logo": "/logos/king-karak-salmabad-tea-tazz.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Salmabad",
+    "cuisine": "Fast Food",
+    "rating": 4.7,
+    "reviewCount": "220+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97334646425",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "king-karak-salmabad-tea-tazz-1",
+        "name": "Chickies Chicken Sandwich",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "king-karak-salmabad-tea-tazz-2",
+        "name": "Tea Tazz Special Burger",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "king-karak-salmabad-tea-tazz-3",
+        "name": "Hotdogs",
+        "category": "Signature Items",
+        "price": 2.9,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "lemon-budaiya": {
+    "name": "Lemon Budaiya",
+    "logo": "/logos/lemon-budaiya.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Budaiya",
+    "cuisine": "Fast Food",
+    "rating": 4.8,
+    "reviewCount": "60+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97366990331",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "lemon-budaiya-1",
+        "name": "Tawook Wrap",
+        "category": "Signature Items",
+        "price": 1.32,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "lemon-budaiya-2",
+        "name": "Shish Barak",
+        "category": "Signature Items",
+        "price": 3.85,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg",
+        "popular": true
+      },
+      {
+        "id": "lemon-budaiya-3",
+        "name": "Urban Cheese Burger",
+        "category": "Signature Items",
+        "price": 4.29,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "my-corner": {
+    "name": "My corner",
+    "logo": "/logos/my-corner.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Isa Town",
+    "cuisine": "Fast Food",
+    "rating": 4.9,
+    "reviewCount": "80+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97337171515",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "my-corner-1",
+        "name": "Zinger Burger Special",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "my-corner-2",
+        "name": "Anjos Burger",
+        "category": "Signature Items",
+        "price": 2.35,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "my-corner-3",
+        "name": "Crunchy Meal",
+        "category": "Meals & Combos",
+        "price": 2.9,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "my-corner-4",
+        "name": "Broasted Chicken",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "adam-oven-and-broasted": {
+    "name": "Adam Oven And Broasted",
+    "logo": "/logos/adam-oven-and-broasted.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Shawarma",
+    "rating": 4.6,
+    "reviewCount": "140+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317414211",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "adam-oven-and-broasted-1",
+        "name": "Meat With Paste",
+        "category": "Shawarma & Wraps",
+        "price": 0.8,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "adam-oven-and-broasted-2",
+        "name": "Labina Chicken Shawarma Cheese",
+        "category": "Shawarma & Wraps",
+        "price": 1.2,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "adam-oven-and-broasted-3",
+        "name": "Turkish Kabab",
+        "category": "Shawarma & Wraps",
+        "price": 1.4,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      }
+    ]
+  },
+  "adam-pastries": {
+    "name": "Adam Pastries",
+    "logo": "/logos/adam-pastries.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Shawarma",
+    "rating": 4.7,
+    "reviewCount": "160+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317330091",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "adam-pastries-1",
+        "name": "Chicken Sarookh Roosi Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 2,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "adam-pastries-2",
+        "name": "Sarookh Roosi Meal",
+        "category": "Meals & Combos",
+        "price": 3,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "popular": true
+      },
+      {
+        "id": "adam-pastries-3",
+        "name": "Large Chicken Shawarma Plate",
+        "category": "Meals & Combos",
+        "price": 3.6,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "al-jabriya-turkish-restaurant": {
+    "name": "Al Jabriya Turkish Restaurant",
+    "logo": "/logos/al-jabriya-turkish-restaurant.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Shawarma",
+    "rating": 4.8,
+    "reviewCount": "180+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317330108",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "al-jabriya-turkish-restaurant-1",
+        "name": "Sarookh Roosy Sandwich",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "al-jabriya-turkish-restaurant-2",
+        "name": "Mandi Grill Chicken",
+        "category": "Shawarma & Wraps",
+        "price": 1.55,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "al-jabriya-turkish-restaurant-3",
+        "name": "Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 2,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      }
+    ]
+  },
+  "al-mudeef-restaurant": {
+    "name": "Al Mudeef Restaurant",
+    "logo": "/logos/al-mudeef-restaurant.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Shawarma",
+    "rating": 4.9,
+    "reviewCount": "200+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317410808",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "al-mudeef-restaurant-1",
+        "name": "Malgom Meat",
+        "category": "Shawarma & Wraps",
+        "price": 0.8,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "al-mudeef-restaurant-2",
+        "name": "Roosi Chicken",
+        "category": "Shawarma & Wraps",
+        "price": 1.6,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "al-mudeef-restaurant-3",
+        "name": "Roosi Meat",
+        "category": "Shawarma & Wraps",
+        "price": 1.7,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      }
+    ]
+  },
+  "al-mudeef-turkish-grills": {
+    "name": "Al Mudeef Turkish Grills",
+    "logo": "/logos/al-mudeef-turkish-grills.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Al Hidd",
+    "cuisine": "Shawarma",
+    "rating": 4.5,
+    "reviewCount": "220+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317678771",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "al-mudeef-turkish-grills-1",
+        "name": "Chicken Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 0.85,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "al-mudeef-turkish-grills-2",
+        "name": "Meat Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 0.9,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "popular": true
+      },
+      {
+        "id": "al-mudeef-turkish-grills-3",
+        "name": "Malgoom Meat",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      },
+      {
+        "id": "al-mudeef-turkish-grills-4",
+        "name": "Arabic Shawarma Meat",
+        "category": "Shawarma & Wraps",
+        "price": 2.5,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      }
+    ]
+  },
+  "al-shamaadan-restaurant": {
+    "name": "Al-Shamaadan Restaurant",
+    "logo": "/logos/al-shamaadan-restaurant.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Shawarma",
+    "rating": 4.6,
+    "reviewCount": "60+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317422812",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "instagramUrl": "https://instagram.com/alshamadangrill",
+    "menu": [
+      {
+        "id": "al-shamaadan-restaurant-1",
+        "name": "Meat Shawerma",
+        "category": "Shawarma & Wraps",
+        "price": 0.8,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "al-shamaadan-restaurant-2",
+        "name": "Fattoush",
+        "category": "Sides & Extras",
+        "price": 1.3,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg",
+        "popular": true
+      },
+      {
+        "id": "al-shamaadan-restaurant-3",
+        "name": "Turkish Dolma",
+        "category": "Shawarma & Wraps",
+        "price": 2.2,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      }
+    ]
+  },
+  "aljabriya-restaurant-jid-ali": {
+    "name": "Aljabriya Restaurant (Jid Ali)",
+    "logo": "/logos/aljabriya-restaurant-jid-ali.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Jid Ali, Isa Town",
+    "cuisine": "Shawarma",
+    "rating": 4.7,
+    "reviewCount": "80+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317600033",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "aljabriya-restaurant-jid-ali-1",
+        "name": "Shawarma Chicken & Meat",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "aljabriya-restaurant-jid-ali-2",
+        "name": "Chicken Shawarma Sarookh",
+        "category": "Shawarma & Wraps",
+        "price": 1.55,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "aljabriya-restaurant-jid-ali-3",
+        "name": "Mandi",
+        "category": "Shawarma & Wraps",
+        "price": 2,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      }
+    ]
+  },
+  "blue-beach-restaurant-grils": {
+    "name": "Blue Beach Restaurant & Grils",
+    "logo": "/logos/blue-beach-restaurant-grils.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Shawarma",
+    "rating": 4.8,
+    "reviewCount": "100+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97313331122",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "blue-beach-restaurant-grils-1",
+        "name": "Malgoom Chicken XXL",
+        "category": "Shawarma & Wraps",
+        "price": 1.7,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "blue-beach-restaurant-grils-2",
+        "name": "Meat XXL",
+        "category": "Shawarma & Wraps",
+        "price": 1.7,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "popular": true
+      },
+      {
+        "id": "blue-beach-restaurant-grils-3",
+        "name": "Shawarma Roosi",
+        "category": "Shawarma & Wraps",
+        "price": 1.7,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      },
+      {
+        "id": "blue-beach-restaurant-grils-4",
+        "name": "Kabab Meat Fresh",
+        "category": "Shawarma & Wraps",
+        "price": 1.7,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      }
+    ]
+  },
+  "doner-club": {
+    "name": "Doner club",
+    "logo": "/logos/doner-club.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Isa Town",
+    "cuisine": "Shawarma",
+    "rating": 4.9,
+    "reviewCount": "120+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97377991010",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "doner-club-1",
+        "name": "Tortilla Wrap Chicken",
+        "category": "Shawarma & Wraps",
+        "price": 1.7,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "doner-club-2",
+        "name": "Tortilla Wrap Beef",
+        "category": "Shawarma & Wraps",
+        "price": 1.9,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "popular": true
+      },
+      {
+        "id": "doner-club-3",
+        "name": "Wholemeat Beef",
+        "category": "Shawarma & Wraps",
+        "price": 2,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      },
+      {
+        "id": "doner-club-4",
+        "name": "Arabic Shawarma Beef + 2 Mojitos",
+        "category": "Meals & Combos",
+        "price": 6,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      }
+    ]
+  },
+  "halab-grills": {
+    "name": "Halab Grills",
+    "logo": "/logos/halab-grills.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Shawarma",
+    "rating": 4.5,
+    "reviewCount": "140+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317420048",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "halab-grills-1",
+        "name": "Beef & Chicken Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "halab-grills-2",
+        "name": "Malgoom",
+        "category": "Shawarma & Wraps",
+        "price": 1.55,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "popular": true
+      },
+      {
+        "id": "halab-grills-3",
+        "name": "Kabab Halabi",
+        "category": "Shawarma & Wraps",
+        "price": 2,
+        "description": "House favorite from our shawarma kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      }
+    ]
+  },
+  "zaweyat-qaws-al-matar-shawarma-busaiteen": {
+    "name": "ZAWEYAT QAWS AL MATAR SHAWARMA زاوية قوس المطر شاورما",
+    "logo": "/logos/zaweyat-qaws-al-matar-shawarma-busaiteen.png",
+    "coverImage": "/src/assets/images/cover_shawarma_grill_1797011850417.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Shawarma",
+    "rating": 4.6,
+    "reviewCount": "160+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317484807",
+    "accentColor": "#B45309",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "zaweyat-qaws-al-matar-shawarma-busaiteen-1",
+        "name": "Beef Malghoom Double Cheese",
+        "category": "Shawarma & Wraps",
+        "price": 0.85,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "zaweyat-qaws-al-matar-shawarma-busaiteen-2",
+        "name": "Hassanmatar",
+        "category": "Shawarma & Wraps",
+        "price": 1,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "popular": true
+      },
+      {
+        "id": "zaweyat-qaws-al-matar-shawarma-busaiteen-3",
+        "name": "Fillet Malghoom",
+        "category": "Shawarma & Wraps",
+        "price": 1.1,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      },
+      {
+        "id": "zaweyat-qaws-al-matar-shawarma-busaiteen-4",
+        "name": "Arabic Beef Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 1.85,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      },
+      {
+        "id": "zaweyat-qaws-al-matar-shawarma-busaiteen-5",
+        "name": "Arabic Mixed Shawarma",
+        "category": "Shawarma & Wraps",
+        "price": 1.9,
+        "description": "Prepared fresh to order in shawarma style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg"
+      }
+    ]
+  },
+  "gate-house-karak": {
+    "name": "Gate House Karak",
+    "logo": "/logos/gate-house-karak.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Busaiteen",
+    "cuisine": "Karak Cafe",
+    "rating": 4.5,
+    "reviewCount": "60+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97317330191",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "gate-house-karak-1",
+        "name": "Karak Chai",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "gate-house-karak-2",
+        "name": "Cheese Oman Chips Chapati",
+        "category": "Sandwiches & Chapati",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "popular": true
+      },
+      {
+        "id": "gate-house-karak-3",
+        "name": "Nutella Chapati",
+        "category": "Sandwiches & Chapati",
+        "price": 0.4,
+        "description": "House favorite from our karak cafe kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      }
+    ]
+  },
+  "karak-city": {
+    "name": "Karak city",
+    "logo": "/logos/karak-city.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Karak Cafe",
+    "rating": 4.6,
+    "reviewCount": "80+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97317000000",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "karak-city-1",
+        "name": "Keema",
+        "category": "Sandwiches & Chapati",
+        "price": 0.2,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "karak-city-2",
+        "name": "Horlicks",
+        "category": "Drinks & Tea",
+        "price": 0.3,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "popular": true
+      },
+      {
+        "id": "karak-city-3",
+        "name": "Club Sandwiches",
+        "category": "Sandwiches & Chapati",
+        "price": 1,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      },
+      {
+        "id": "karak-city-4",
+        "name": "Zinger Burger With Fries",
+        "category": "Sides & Extras",
+        "price": 1,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "karak-tea-and-sandwiches": {
+    "name": "Karak tea and sandwiches",
+    "logo": "/logos/karak-tea-and-sandwiches.png",
+    "coverImage": "/src/assets/images/cover_karak_cafe_1797011850591.jpg",
+    "area": "Seef",
+    "cuisine": "Karak Cafe",
+    "rating": 4.7,
+    "reviewCount": "100+",
+    "prepTime": "15–25 mins",
+    "whatsapp": "97317000000",
+    "accentColor": "#0F766E",
+    "deliveryFee": 0.3,
+    "menu": [
+      {
+        "id": "karak-tea-and-sandwiches-1",
+        "name": "Karak Tea",
+        "category": "Drinks & Tea",
+        "price": 0.2,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "karak-tea-and-sandwiches-2",
+        "name": "Horlicks",
+        "category": "Drinks & Tea",
+        "price": 0.5,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "popular": true
+      },
+      {
+        "id": "karak-tea-and-sandwiches-3",
+        "name": "Arabic Coffee",
+        "category": "Drinks & Tea",
+        "price": 0.6,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg"
+      },
+      {
+        "id": "karak-tea-and-sandwiches-4",
+        "name": "Awai Khalb",
+        "category": "Sandwiches & Chapati",
+        "price": 1,
+        "description": "Prepared fresh to order in karak cafe style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      }
+    ]
+  },
+  "biryani-darbar-restaurant": {
+    "name": "BIRYANI DARBAR RESTAURANT",
+    "logo": "/logos/biryani-darbar-restaurant.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Biryani",
+    "rating": 4.8,
+    "reviewCount": "220+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97317345657",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "biryani-darbar-restaurant-1",
+        "name": "Chicken Biryani",
+        "category": "Biryani & Grills",
+        "price": 2.4,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "biryani-darbar-restaurant-2",
+        "name": "Fish Biryani",
+        "category": "Biryani & Grills",
+        "price": 2.5,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "popular": true
+      },
+      {
+        "id": "biryani-darbar-restaurant-3",
+        "name": "Chicken 65 Biryani",
+        "category": "Biryani & Grills",
+        "price": 2.6,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "biryani-darbar-restaurant-4",
+        "name": "Mutton Biryani",
+        "category": "Biryani & Grills",
+        "price": 2.65,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      },
+      {
+        "id": "biryani-darbar-restaurant-5",
+        "name": "Beef Biryani",
+        "category": "Biryani & Grills",
+        "price": 2.65,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      }
+    ]
+  },
+  "biriyani-land-restaurant": {
+    "name": "Biriyani land restaurant",
+    "logo": "/logos/biriyani-land-restaurant.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Biryani",
+    "rating": 4.9,
+    "reviewCount": "60+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97317599017",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "biriyani-land-restaurant-1",
+        "name": "Chicken Biryani",
+        "category": "Biryani & Grills",
+        "price": 1.3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "biriyani-land-restaurant-2",
+        "name": "Chicken Bukhari",
+        "category": "Biryani & Grills",
+        "price": 1.3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "biriyani-land-restaurant-3",
+        "name": "Chicken Zurbian",
+        "category": "Biryani & Grills",
+        "price": 1.3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "biriyani-land-restaurant-4",
+        "name": "Meat Zurbian",
+        "category": "Biryani & Grills",
+        "price": 3,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      }
+    ]
+  },
+  "lahore-restaurant": {
+    "name": "Lahore restaurant",
+    "logo": "/logos/lahore-restaurant.png",
+    "coverImage": "/src/assets/images/cover_biryani_feast_1797017546772.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Biryani",
+    "rating": 4.5,
+    "reviewCount": "80+",
+    "prepTime": "30–40 mins",
+    "whatsapp": "97317413236",
+    "accentColor": "#9F1239",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "lahore-restaurant-1",
+        "name": "Biryani Rice",
+        "category": "Sides & Extras",
+        "price": 0.8,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "lahore-restaurant-2",
+        "name": "Vegetables Biryani",
+        "category": "Biryani & Grills",
+        "price": 1.2,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg",
+        "popular": true
+      },
+      {
+        "id": "lahore-restaurant-3",
+        "name": "Brian Masala",
+        "category": "Biryani & Grills",
+        "price": 1.5,
+        "description": "Prepared fresh to order in biryani style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_biryani_bowl_1797017546413.jpg"
+      }
+    ]
+  },
+  "burger-gate-alhidd": {
+    "name": "Burger Gate AlHidd بوابة البرجرالحد",
+    "logo": "/logos/burger-gate-alhidd.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Al Hidd",
+    "cuisine": "Burger",
+    "rating": 4.8,
+    "reviewCount": "60+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317675449",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "burger-gate-alhidd-1",
+        "name": "Mashroom Burger",
+        "category": "Burgers",
+        "price": 2.5,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "burger-gate-alhidd-2",
+        "name": "Double Zinger",
+        "category": "Burgers",
+        "price": 3.15,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "burger-gate-alhidd-3",
+        "name": "Stuffed Burger",
+        "category": "Burgers",
+        "price": 3.8,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "fried": {
+    "name": "Fried",
+    "logo": "/logos/fried.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Janabiyah",
+    "cuisine": "Burger",
+    "rating": 4.9,
+    "reviewCount": "80+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317896237",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "fried-1",
+        "name": "Sweet Chilli Smash",
+        "category": "Burgers",
+        "price": 3.5,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "fried-2",
+        "name": "Fried Signature Burger",
+        "category": "Burgers",
+        "price": 3.8,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "fried-3",
+        "name": "Ultimate Beef Burger",
+        "category": "Burgers",
+        "price": 4.6,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "jan-burger-hamad-town": {
+    "name": "Jan Burger (Hamad Town)",
+    "logo": "/logos/jan-burger-hamad-town.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Hamad Town",
+    "cuisine": "Burger",
+    "rating": 4.5,
+    "reviewCount": "100+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317414811",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "instagramUrl": "https://linktr.ee/Janburgerbh",
+    "menu": [
+      {
+        "id": "jan-burger-hamad-town-1",
+        "name": "Charcoal Burgers",
+        "category": "Burgers",
+        "price": 2.5,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "jan-burger-hamad-town-2",
+        "name": "Cheeseburger",
+        "category": "Burgers",
+        "price": 3.15,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "jan-burger-hamad-town-3",
+        "name": "Double Cheeseburger",
+        "category": "Burgers",
+        "price": 3.8,
+        "description": "House favorite from our burger kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "miami-smash-burger": {
+    "name": "Miami Smash Burger",
+    "logo": "/logos/miami-smash-burger.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Janabiyah",
+    "cuisine": "Burger",
+    "rating": 4.6,
+    "reviewCount": "120+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317000000",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "miami-smash-burger-1",
+        "name": "Miami Spice Fries",
+        "category": "Sides & Extras",
+        "price": 1.2,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "miami-smash-burger-2",
+        "name": "Classic Cheese Burger",
+        "category": "Drinks & Tea",
+        "price": 2.5,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "miami-smash-burger-3",
+        "name": "Bacon Burger",
+        "category": "Burgers",
+        "price": 2.8,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      },
+      {
+        "id": "miami-smash-burger-4",
+        "name": "Mushroom Burger",
+        "category": "Burgers",
+        "price": 3,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "pink-burger": {
+    "name": "PINK BURGER",
+    "logo": "/logos/pink-burger.png",
+    "coverImage": "/src/assets/images/cover_burger_grill_1797017547785.jpg",
+    "area": "Al Hidd",
+    "cuisine": "Burger",
+    "rating": 4.7,
+    "reviewCount": "140+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317292911",
+    "accentColor": "#1E40AF",
+    "deliveryFee": 0.6,
+    "menu": [
+      {
+        "id": "pink-burger-1",
+        "name": "BOOM Cheetos Burger",
+        "category": "Burgers",
+        "price": 2.5,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "pink-burger-2",
+        "name": "BOOM Cheetos Burger Meal",
+        "category": "Meals & Combos",
+        "price": 3.3,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "pink-burger-3",
+        "name": "Special Pink Burger Beef",
+        "category": "Burgers",
+        "price": 3.5,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      },
+      {
+        "id": "pink-burger-4",
+        "name": "Special Pink Burger Beef Meal",
+        "category": "Meals & Combos",
+        "price": 4,
+        "description": "Prepared fresh to order in burger style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "al-batra-cafeteria": {
+    "name": "Al Batra Cafeteria",
+    "logo": "/logos/al-batra-cafeteria.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Bilad Al Qadeem",
+    "cuisine": "Fast Food",
+    "rating": 4.6,
+    "reviewCount": "220+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317232228",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "al-batra-cafeteria-1",
+        "name": "Keema Sandwiches",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "al-batra-cafeteria-2",
+        "name": "Kufta Sandwiches",
+        "category": "Signature Items",
+        "price": 2.35,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg",
+        "popular": true
+      },
+      {
+        "id": "al-batra-cafeteria-3",
+        "name": "Kabab Sandwiches",
+        "category": "Signature Items",
+        "price": 2.9,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_grill_platter_1797011850700.jpg"
+      },
+      {
+        "id": "al-batra-cafeteria-4",
+        "name": "Falafel Sandwiches",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_chapati_wrap_1797011852880.jpg"
+      },
+      {
+        "id": "al-batra-cafeteria-5",
+        "name": "Zinger Burger Combo",
+        "category": "Meals & Combos",
+        "price": 2.35,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "al-haramain-cafeteria": {
+    "name": "Al Haramain Cafeteria الحرمين سترة",
+    "logo": "/logos/al-haramain-cafeteria.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Sitra",
+    "cuisine": "Fast Food",
+    "rating": 4.7,
+    "reviewCount": "60+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317731460",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "instagramUrl": "https://instagram.com/alharamainsitra",
+    "menu": [
+      {
+        "id": "al-haramain-cafeteria-1",
+        "name": "Shawarma",
+        "category": "Signature Items",
+        "price": 0.35,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_shawarma_wrap_1797011850173.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "al-haramain-cafeteria-2",
+        "name": "Haramain Special",
+        "category": "Signature Items",
+        "price": 1.3,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "al-haramain-cafeteria-3",
+        "name": "Miya Miya Chicken",
+        "category": "Signature Items",
+        "price": 1.4,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      }
+    ]
+  },
+  "al-karama-tubli": {
+    "name": "Al Karama Tubli",
+    "logo": "/logos/al-karama-tubli.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Tubli",
+    "cuisine": "Fast Food",
+    "rating": 4.8,
+    "reviewCount": "80+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317789646",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "al-karama-tubli-1",
+        "name": "Zinger Burger",
+        "category": "Signature Items",
+        "price": 1.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "al-karama-tubli-2",
+        "name": "Hot Dog Malghoom",
+        "category": "Signature Items",
+        "price": 2.35,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "al-karama-tubli-3",
+        "name": "Family Club",
+        "category": "Signature Items",
+        "price": 2.9,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg"
+      },
+      {
+        "id": "al-karama-tubli-4",
+        "name": "Cocktail Juice",
+        "category": "Drinks & Tea",
+        "price": 0.8,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true
+      }
+    ]
+  },
+  "mr-hotdog": {
+    "name": "Mr Hotdog",
+    "logo": "/logos/mr-hotdog.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Budaiya",
+    "cuisine": "Fast Food",
+    "rating": 4.9,
+    "reviewCount": "100+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317488887",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "mr-hotdog-1",
+        "name": "Alsi Cola",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "mr-hotdog-2",
+        "name": "Bacono Hotdog Meal",
+        "category": "Meals & Combos",
+        "price": 2.8,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg",
+        "popular": true
+      },
+      {
+        "id": "mr-hotdog-3",
+        "name": "Cheesy Mushroom Hotdog Meal",
+        "category": "Meals & Combos",
+        "price": 3,
+        "description": "Prepared fresh to order in fast food style.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
+  },
+  "tea-team-sanad": {
+    "name": "Tea Team - Sanad",
+    "logo": "/logos/tea-team-sanad.png",
+    "coverImage": "/src/assets/images/cover_broasted_chicken_1797017547544.jpg",
+    "area": "Sanad",
+    "cuisine": "Fast Food",
+    "rating": 4.5,
+    "reviewCount": "120+",
+    "prepTime": "20–30 mins",
+    "whatsapp": "97317005851",
+    "accentColor": "#C2410C",
+    "deliveryFee": 0.5,
+    "menu": [
+      {
+        "id": "tea-team-sanad-1",
+        "name": "Karak Tea",
+        "category": "Drinks & Tea",
+        "price": 0.4,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_karak_cup_1797011851889.jpg",
+        "badge": "Best Seller",
+        "badgeAr": "الأكثر مبيعاً",
+        "popular": true
+      },
+      {
+        "id": "tea-team-sanad-2",
+        "name": "Club Sandwiches",
+        "category": "Signature Items",
+        "price": 2.35,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_broasted_meal_1797017547541.jpg",
+        "popular": true
+      },
+      {
+        "id": "tea-team-sanad-3",
+        "name": "Spanish Taste Burger",
+        "category": "Signature Items",
+        "price": 2.9,
+        "description": "House favorite from our fast food kitchen.",
+        "inStock": true,
+        "image": "/src/assets/images/food_smash_burger_1797017547682.jpg"
+      }
+    ]
   }
 }
