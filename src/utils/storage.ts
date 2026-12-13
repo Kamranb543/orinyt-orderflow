@@ -1,5 +1,6 @@
 import businessesJson from '../data/businesses.json';
 import type { BusinessesMap, Restaurant, RestaurantOverrides } from '../types/business';
+import { buildDynamicRestaurant, type DynamicUrlParams } from './dynamicShop';
 
 export const businessesData = businessesJson as BusinessesMap;
 
@@ -15,10 +16,21 @@ export function getShopSlugs(): string[] {
 }
 
 export function resolveShopSlug(requestedSlug: string | null | undefined): string {
-  const slugs = getShopSlugs();
-  if (requestedSlug && businessesData[requestedSlug]) {
-    return requestedSlug;
+  const trimmed = requestedSlug?.trim();
+  if (trimmed) {
+    if (businessesData[trimmed]) {
+      return trimmed;
+    }
+    const normalized = trimmed
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '');
+    if (normalized && businessesData[normalized]) {
+      return normalized;
+    }
+    return trimmed;
   }
+  const slugs = getShopSlugs();
   return slugs[0] ?? 'al-noor-shawarma';
 }
 
@@ -54,8 +66,11 @@ export function clearShopOverrides(slug: string): void {
   }
 }
 
-export function getResolvedRestaurant(slug: string): Restaurant {
-  const base = businessesData[slug] ?? businessesData[resolveShopSlug(null)];
+export function getResolvedRestaurant(
+  slug: string,
+  dynamicParams?: DynamicUrlParams,
+): Restaurant {
+  const base = businessesData[slug] ?? buildDynamicRestaurant(slug, dynamicParams);
   const overrides = getShopOverrides(slug);
 
   const deliveryFee =

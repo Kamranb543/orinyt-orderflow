@@ -245,7 +245,9 @@ export function Storefront({
                 <span className="inline-flex items-center gap-1 font-medium text-neutral-800">
                   <MapPin className="h-3.5 w-3.5 text-neutral-500 shrink-0" />
                   <span>
-                    {displayArea}, {t.bahrain}
+                    {displayArea === 'Bahrain' || displayArea === t.bahrain
+                      ? t.bahrain
+                      : `${displayArea}, ${t.bahrain}`}
                   </span>
                 </span>
                 <span aria-hidden="true" className="text-neutral-300">

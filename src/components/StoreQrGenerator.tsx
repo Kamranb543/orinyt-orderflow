@@ -57,6 +57,17 @@ export function StoreQrGenerator({ slug, restaurant }: StoreQrGeneratorProps) {
     setCustomOrigin(loadCustomDomain(slug));
   }, [slug]);
 
+  const activeDynamicQuery = useMemo(() => {
+    const current = new URLSearchParams(window.location.search);
+    const preserved = new URLSearchParams();
+    preserved.set('shop', slug);
+    ['cat', 'name', 'area', 'location', 'loc', 'whatsapp', 'phone'].forEach((key) => {
+      const val = current.get(key);
+      if (val) preserved.set(key, val);
+    });
+    return preserved.toString();
+  }, [slug]);
+
   const storeUrl = useMemo(() => {
     const trimmed = customOrigin.trim().replace(/\/+$/, '');
     const base =
@@ -65,8 +76,8 @@ export function StoreQrGenerator({ slug, restaurant }: StoreQrGeneratorProps) {
         : trimmed
           ? `https://${trimmed}`
           : window.location.origin;
-    return `${base}/?shop=${encodeURIComponent(slug)}`;
-  }, [customOrigin, slug]);
+    return `${base}/?${activeDynamicQuery}`;
+  }, [customOrigin, activeDynamicQuery]);
 
   const cleanDisplayUrl = useMemo(() => {
     return storeUrl.replace(/^https?:\/\//i, '');
@@ -185,9 +196,11 @@ export function StoreQrGenerator({ slug, restaurant }: StoreQrGeneratorProps) {
       ctx.fillText(restaurant.name, width / 2, 304, maxTitleWidth);
 
       // Area subtitle
+      const areaLabel =
+        restaurant.area === 'Bahrain' ? 'Bahrain' : `${restaurant.area}, Bahrain`;
       ctx.fillStyle = '#6B7280';
       ctx.font = '500 28px "Plus Jakarta Sans", system-ui, sans-serif';
-      ctx.fillText(`${restaurant.area}, Bahrain`, width / 2, 352, maxTitleWidth);
+      ctx.fillText(areaLabel, width / 2, 352, maxTitleWidth);
 
       // QR Code Frame with accentColor border
       const qrFrameSize = 720;
@@ -269,7 +282,7 @@ export function StoreQrGenerator({ slug, restaurant }: StoreQrGeneratorProps) {
                 {restaurant.name}
               </h2>
               <p className="text-xs font-medium text-neutral-500 mt-0.5">
-                {restaurant.area}, Bahrain
+                {restaurant.area === 'Bahrain' ? 'Bahrain' : `${restaurant.area}, Bahrain`}
               </p>
 
               {/* High-Contrast QR Code framed by accentColor */}
@@ -372,7 +385,7 @@ export function StoreQrGenerator({ slug, restaurant }: StoreQrGeneratorProps) {
             <div className="flex items-center justify-between text-xs">
               <span className="font-semibold text-neutral-700">Active Ordering URL</span>
               <a
-                href={`/?shop=${encodeURIComponent(slug)}`}
+                href={`/?${activeDynamicQuery}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-neutral-500 hover:text-neutral-900 font-medium"
