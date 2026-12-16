@@ -1,6 +1,7 @@
 import businessesJson from '../data/businesses.json';
 import type { BusinessesMap, Restaurant, RestaurantOverrides } from '../types/business';
-import { buildDynamicRestaurant, type DynamicUrlParams } from './dynamicShop';
+import type { DynamicUrlParams } from './dynamicShop';
+import { resolveRestaurantFromMap, resolveShopSlugFromMap } from './shopMeta';
 
 export const businessesData = businessesJson as BusinessesMap;
 
@@ -16,22 +17,7 @@ export function getShopSlugs(): string[] {
 }
 
 export function resolveShopSlug(requestedSlug: string | null | undefined): string {
-  const trimmed = requestedSlug?.trim();
-  if (trimmed) {
-    if (businessesData[trimmed]) {
-      return trimmed;
-    }
-    const normalized = trimmed
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, '-')
-      .replace(/^-+|-+$/g, '');
-    if (normalized && businessesData[normalized]) {
-      return normalized;
-    }
-    return trimmed;
-  }
-  const slugs = getShopSlugs();
-  return slugs[0] ?? 'al-noor-shawarma';
+  return resolveShopSlugFromMap(businessesData, requestedSlug);
 }
 
 const OVERRIDE_KEY_PREFIX = 'bdo_shop_overrides_v1_';
@@ -70,7 +56,7 @@ export function getResolvedRestaurant(
   slug: string,
   dynamicParams?: DynamicUrlParams,
 ): Restaurant {
-  const base = businessesData[slug] ?? buildDynamicRestaurant(slug, dynamicParams);
+  const base = resolveRestaurantFromMap(businessesData, slug, dynamicParams);
   const overrides = getShopOverrides(slug);
 
   const deliveryFee =

@@ -10,6 +10,7 @@ import { ShopSwitcherModal } from './components/ShopSwitcherModal';
 import { Storefront } from './components/Storefront';
 import type { CartItem, Language, MenuItem, Restaurant } from './types/business';
 import type { DynamicUrlParams } from './utils/dynamicShop';
+import { buildShopPageMeta, extractDynamicParams } from './utils/shopMeta';
 import { getResolvedRestaurant, resolveShopSlug } from './utils/storage';
 
 interface RouteState {
@@ -38,13 +39,18 @@ function parseLocation(): RouteState {
   const shopSlug = resolveShopSlug(requestedShop);
   const path = pathname === '/manage' ? '/manage' : '/';
   const isDemoMode = params.get('demo') === 'true';
-  const dynamicParams: DynamicUrlParams = {
-    cat: params.get('cat') ?? params.get('category'),
-    name: params.get('name'),
-    area: params.get('area') ?? params.get('location') ?? params.get('loc'),
-    whatsapp: params.get('whatsapp') ?? params.get('phone'),
-  };
+  const dynamicParams = extractDynamicParams(params);
   return { path, shopSlug, isDemoMode, dynamicParams };
+}
+
+function upsertHeadMeta(attrName: 'name' | 'property', attrValue: string, content: string): void {
+  let el = document.head.querySelector(`meta[${attrName}="${attrValue}"]`) as HTMLMetaElement | null;
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attrName, attrValue);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
 }
 
 export default function App() {
@@ -91,9 +97,35 @@ export default function App() {
   }, [route.shopSlug, route.dynamicParams, syncFromStorage]);
 
   useEffect(() => {
-    const name = lang === 'ar' && restaurant.nameAr ? restaurant.nameAr : restaurant.name;
-    document.title = `${name} — Direct Order`;
-  }, [restaurant.name, restaurant.nameAr, lang]);
+    const meta = buildShopPageMeta({
+      restaurant,
+      slug: route.shopSlug,
+      origin: window.location.origin,
+      pathname: route.path,
+      searchParams: new URLSearchParams(window.location.search),
+      lang,
+    });
+    document.documentElement.lang = lang;
+    document.title = meta.title;
+    upsertHeadMeta('name', 'description', meta.description);
+    upsertHeadMeta('property', 'og:site_name', meta.siteName);
+    upsertHeadMeta('property', 'og:title', meta.title);
+    upsertHeadMeta('property', 'og:description', meta.description);
+    upsertHeadMeta('property', 'og:url', meta.canonicalUrl);
+    upsertHeadMeta('property', 'og:image', meta.image);
+    upsertHeadMeta('property', 'og:image:alt', meta.imageAlt);
+    upsertHeadMeta('name', 'twitter:title', meta.title);
+    upsertHeadMeta('name', 'twitter:description', meta.description);
+    upsertHeadMeta('name', 'twitter:image', meta.image);
+
+    let canonicalEl = document.head.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+    if (!canonicalEl) {
+      canonicalEl = document.createElement('link');
+      canonicalEl.rel = 'canonical';
+      document.head.appendChild(canonicalEl);
+    }
+    canonicalEl.href = meta.canonicalUrl;
+  }, [restaurant, route.shopSlug, route.path, lang]);
 
   useEffect(() => {
     const handlePopState = () => {

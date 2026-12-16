@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/render.ts": {
+      "includeFiles": "{dist/index.html,src/data/businesses.json}"
+    }
+  },
+  "routes": [
+    { "src": "^/$", "dest": "/api/render" },
+    { "src": "^/manage/?$", "dest": "/api/render?__route=/manage" },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/api/render" }
+  ]
+}
